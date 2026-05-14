@@ -1,0 +1,74 @@
+body{
+    font-family: Arial, sans-serif;
+    background: antiquewhite;
+    color: dimgray;
+}
+
+.navbar{
+    background-color: darkgreen !important;
+}
+
+header{
+    padding: 60px 0;
+    background: linear-gradient(135deg, peachpuff, moccasin);
+    color: darkgreen;
+    border-radius: 0 0 30px 30px;
+    margin-bottom: 30px;
+}
+
+h1, h2, h3 {
+    color: forestgreen;
+}
+
+.card{
+    margin-bottom: 20px;
+    border: 1px solid navajowhite;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-title{
+    color: darkgreen;
+}
+
+.card-text{
+    color: gray;
+}
+
+.btn-primary{
+    background-color: seagreen;
+    border-color: seagreen;
+}
+
+.btn-success{
+    background-color: mediumseagreen;
+    border-color: mediumseagreen;
+}
+
+.footer{
+    background: darkslategray;
+    color: oldlace;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+.footer a{
+    color: palegreen;
+    text-decoration: none;
+}
+
+.footer a:hover{
+    text-decoration: underline;
+}
+
+.footer p, .footer small{
+    margin-bottom: 5px;
+}
+
+.table{
+    background: white;
+}
+
+.dark-mode{
+    background-color: black;
+    color: white;
+}
